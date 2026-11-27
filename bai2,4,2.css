@@ -1,0 +1,9 @@
+.multi-column {
+    column-count: 3;
+    column-rule: 1px solid blue;
+    column-gap: 20px;
+
+    -webkit-column-count: 3;
+    -webkit-column-rule: 1px solid blue;
+    -webkit-column-gap: 20px;
+}
